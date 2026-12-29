@@ -23,12 +23,20 @@
 
 window.NEWS_POSTS = [
    {
+  file: "africa-news-comment-un-stalemate.html",
+  title: "The UN Stalemate and the Dance That Washington Never Forgot",
+  date: "December 29, 2026",
+  category: "Opinion Pieces",
+  excerpt: "This might be a good moment to remember that the very recent stalemate over the election of a UN Secretary-General is...",
+  featured: true
+},
+   {
   file: "the-africa-news-edition-nov17.html",
   title: "November 17 - 48 Hour Regional Roundup",
   date: "November 17, 2026",
   category: "The last 48 Hours in Africa",
   excerpt: "What can be asserted without evidence, can be also dismissed without evidence.",
-  featured: true
+  featured: false
 },
    {
   file: "the-africa-news-edition-nov14.html",
