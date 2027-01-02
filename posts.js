@@ -23,12 +23,20 @@
 
 window.NEWS_POSTS = [
    {
+  file: "africa-news-2026-year-in-review.html",
+  title: "2026: THE YEAR THAT SHAPED AFRICA",
+  date: "December 31, 2026",
+  category: "Opinion Pieces",
+  excerpt: "15 stories that defined a continent in transition",
+  featured: true
+},
+   {
   file: "africa-news-comment-un-stalemate.html",
   title: "The UN Stalemate and the Dance That Washington Never Forgot",
   date: "December 29, 2026",
   category: "Opinion Pieces",
   excerpt: "This might be a good moment to remember that the very recent stalemate over the election of a UN Secretary-General is...",
-  featured: true
+  featured: false
 },
    {
   file: "the-africa-news-edition-nov17.html",
